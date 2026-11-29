@@ -5,6 +5,6 @@
     "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.0/zero_rejoin.apk",
     "sha256":  "44ca856a8c686f1a4e639ccb9b58369b5615c16c341b71051035fabd9c81c670",
     "size":  70299934,
-    "notes":  "BLA DEX hardened + 67MB encrypted decoy bulk; rebrand Zero; R8 + .pyc + IntegrityGuard",
+    "notes":  "Cập nhật bảo mật và độ ổn định.",
     "publishedAt":  "2026-11-29T17:16:09Z"
 }
