@@ -3,8 +3,8 @@
     "versionCode":  31001,
     "mandatory":  true,
     "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.1/zero_rejoin.apk",
-    "sha256":  "0f51dabe9e1b37f4adaf723c03fbac3d3480b5c92304e72a5db0fd046fde62bd",
-    "size":  17853282,
-    "notes":  "Auto-update: Zero Rejoin card + version.json check every 10s + root install",
-    "publishedAt":  "2026-11-29T16:19:14Z"
+    "sha256":  "c08aab5dd2f2d95b476f6a56c1619d1614d13582097c50ceddd0a15ebab24fd7",
+    "size":  17853362,
+    "notes":  "Zero Rejoin auto-update (fixed GitHub release-asset redirect) + UI card + forced update",
+    "publishedAt":  "2026-11-29T16:22:48Z"
 }
