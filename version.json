@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.2",
-    "versionCode":  31002,
+    "version":  "1.0.4",
+    "versionCode":  31004,
     "mandatory":  true,
-    "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.2/zero_rejoin.apk",
-    "sha256":  "3e7e3b86ca09d5f29207761ad7151cb8054b0b2b23455769c2f63765c720f208",
-    "size":  17853506,
-    "notes":  "Splash chi con \u0027Android Root Edition\u0027; retry cap nhat sau 120s neu that bai",
-    "publishedAt":  "2026-11-29T16:28:02Z"
+    "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.4/zero_rejoin.apk",
+    "sha256":  "3e5ea3c9eaf89f68e71ee2eb1a5d4e33b59937acb9460abb471b532a94c4825a",
+    "size":  17853786,
+    "notes":  "Nguon version = tag GitHub (khong bi cache); tu cai lai sau 30s neu that bai; splash \u0027Android Root Edition\u0027",
+    "publishedAt":  "2026-11-29T16:31:47Z"
 }
