@@ -1,10 +1,10 @@
 {
     "version":  "1.0.0",
-    "versionCode":  31200,
+    "versionCode":  31201,
     "mandatory":  true,
     "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.0/zero_rejoin.apk",
-    "sha256":  "44ca856a8c686f1a4e639ccb9b58369b5615c16c341b71051035fabd9c81c670",
-    "size":  70299934,
+    "sha256":  "36042f880515695d601b6eea7e50900109708e6b4756a1ff1ae27d10f1099e20",
+    "size":  70262871,
     "notes":  "Cập nhật bảo mật và độ ổn định.",
-    "publishedAt":  "2026-11-29T17:16:09Z"
+    "publishedAt":  "2026-11-29T17:29:09Z"
 }
