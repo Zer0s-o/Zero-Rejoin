@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.5",
-    "versionCode":  31005,
+    "version":  "1.0.6",
+    "versionCode":  31006,
     "mandatory":  true,
-    "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.5/zero_rejoin.apk",
-    "sha256":  "7be9fcffd23be81b1c13f3786fa9ef72c350da5fee792a258da92a107960e0d1",
-    "size":  17853494,
-    "notes":  "An dong \u0027Tu dong kiem tra (10 giay)\u0027 trong Settings; check version qua tag GitHub co cache-buster",
-    "publishedAt":  "2026-11-29T16:32:53Z"
+    "apk":  "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.6/zero_rejoin.apk",
+    "sha256":  "468517551e4e25a6534c731ab82cfef8366e9608b71a9eeacfa4086f09d5afe7",
+    "size":  17853434,
+    "notes":  "Tu khoi dong sau reboot bat mac dinh; ngon ngu mac dinh tieng Viet",
+    "publishedAt":  "2026-11-29T16:37:22Z"
 }
