@@ -1,10 +1,10 @@
 {
-    "version": "1.0.2",
-    "versionCode": 31203,
+    "version": "1.0.3",
+    "versionCode": 31204,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.2/zero_rejoin.apk",
-    "sha256": "ea51d5b771dad547fe093e3ce253a73152b6a42aae9c8fc9c0143b55f74f3b99",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.3/zero_rejoin.apk",
+    "sha256": "0f16b072a016f5195618b77ee2baea7596c58df64fe887a875b0a5603f71ddc6",
     "size": 70254679,
-    "notes": "Sua loi cap nhat: tu mo quyen Cai dat ung dung khong ro nguon goc. Phien ban 1.0.2.",
-    "publishedAt": "2026-12-19T08:02:03Z"
+    "notes": "Sua loi cookie bi xoay sau khi verify (Set-Cookie). Phien ban 1.0.3.",
+    "publishedAt": "2026-12-19T08:27:18Z"
 }
