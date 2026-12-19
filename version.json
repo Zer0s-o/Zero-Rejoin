@@ -1,10 +1,10 @@
 {
-    "version": "1.0.3",
-    "versionCode": 31204,
+    "version": "2.1.9-cpp",
+    "versionCode": 31205,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v1.0.3/zero_rejoin.apk",
-    "sha256": "0f16b072a016f5195618b77ee2baea7596c58df64fe887a875b0a5603f71ddc6",
-    "size": 70254679,
-    "notes": "Sua loi cookie bi xoay sau khi verify (Set-Cookie). Phien ban 1.0.3.",
-    "publishedAt": "2026-12-19T08:27:18Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.1.9-cpp/zero_rejoin.apk",
+    "sha256": "3f2aab26f4a2b2272287d9a7b3202297b739a2a4fabf9433c193fc0e2b9e7f6a",
+    "size": 5971253,
+    "notes": "Ban C++ 2.1.9-cpp: sua cookie rotation, giu du lieu Python, ho tro arm32/arm64/x86_64. Cap nhat bat buoc.",
+    "publishedAt": "2026-12-19T08:47:11Z"
 }
