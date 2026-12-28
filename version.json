@@ -1,10 +1,10 @@
 {
-    "version": "2.2.4-cpp",
-    "versionCode": 31340,
+    "version": "2.2.5-cpp",
+    "versionCode": 31350,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.4-cpp/zero_rejoin.apk",
-    "sha256": "06fc305bce1b406092313442d04450cead4fe7f87db3babd3d39a7f87ad1f756",
-    "size": 5995829,
-    "notes": "Ban C++ 2.2.4-cpp: fix vong start_rejoin (Roblox khong mo), sync app version + telemetry, solver + heartbeat.",
-    "publishedAt": "2026-12-28T14:54:49Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.5-cpp/zero_rejoin.apk",
+    "sha256": "455ecec998b6d9ccd8a9b19335438df1204e7dcdce951ee92bec2291d115aa0f",
+    "size": 5999925,
+    "notes": "Ban C++ 2.2.5-cpp: chan vong start_rejoin o lop Java (Roblox mo binh thuong), running() gom loop detach, telemetry chong spam, event join/launch.",
+    "publishedAt": "2026-12-28T15:13:30Z"
 }
