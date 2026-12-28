@@ -1,10 +1,10 @@
 {
-    "version": "2.2.3-cpp",
-    "versionCode": 31330,
+    "version": "2.2.4-cpp",
+    "versionCode": 31340,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.3-cpp/zero_rejoin.apk",
-    "sha256": "5b7c91f368f487f3813f92fc70ee9da0f69766774f661899cd94e3feb79a6cd0",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.4-cpp/zero_rejoin.apk",
+    "sha256": "06fc305bce1b406092313442d04450cead4fe7f87db3babd3d39a7f87ad1f756",
     "size": 5995829,
-    "notes": "Ban C++ 2.2.3-cpp: fix version constants (het hien 2.1.9 va het loop cap nhat), solver tu host + telemetry bat san + heartbeat.",
-    "publishedAt": "2026-12-28T14:10:20Z"
+    "notes": "Ban C++ 2.2.4-cpp: fix vong start_rejoin (Roblox khong mo), sync app version + telemetry, solver + heartbeat.",
+    "publishedAt": "2026-12-28T14:54:49Z"
 }
