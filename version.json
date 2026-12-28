@@ -1,10 +1,10 @@
 {
-    "version": "2.2.6-cpp",
-    "versionCode": 31360,
+    "version": "2.2.7-cpp",
+    "versionCode": 31370,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.6-cpp/zero_rejoin.apk",
-    "sha256": "00a3c1909933fa05fb08c83361f6c1a54fd1ff4f626c62e8eb120f31d10ec3e5",
-    "size": 6004021,
-    "notes": "Ban C++ 2.2.6-cpp: telemetry duong presence im lang (presence_unavailable/http_fail/bad_uid) — do duoc vi sao Roblox chua mo.",
-    "publishedAt": "2026-12-28T15:34:20Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.7-cpp/zero_rejoin.apk",
+    "sha256": "6a49e92cce12a3937089b0a3866084f43d123a4cd1030a1eda3c357ff5e9cdf5",
+    "size": 6008117,
+    "notes": "Ban C++ 2.2.7-cpp: FIX CHINH - presence API gui kem cookie account (Roblox bat buoc auth, anon 401 => Roblox khong bao gio mo). Co CSRF retry. Day la ban dung de farm.",
+    "publishedAt": "2026-12-28T15:54:33Z"
 }
