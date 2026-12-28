@@ -1,10 +1,10 @@
 {
-    "version": "2.3.0-cpp",
-    "versionCode": 31400,
+    "version": "2.3.1-cpp",
+    "versionCode": 31410,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.0-cpp/zero_rejoin.apk",
-    "sha256": "0d47c5c93959be12225b1f6ebc16bb81ea339f6f3938d4c199a2940cd202b911",
-    "size": 6012213,
-    "notes": "Ban C++ 2.3.0-cpp: fleet auto-update tu service (khong can mo app) + tat ca fix 2.2.x (presence auth, hold duration 2-3s + ladder, vong start_rejoin, telemetry). Cap nhat bat buoc.",
-    "publishedAt": "2026-12-28T20:43:32Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.1-cpp/zero_rejoin.apk",
+    "sha256": "ef3a0e30fa35b192758d14a42d93bfa389b11ee1a56e4bb8e101e8c171cecf5c",
+    "size": 6016309,
+    "notes": "Ban C++ 2.3.1-cpp: FIX captcha_state doc header (probe cu luon tra rong -> kill/relaunch lap trong khi captcha hien). ZeroAccessibility bao press ve telemetry.",
+    "publishedAt": "2026-12-28T23:59:13Z"
 }
