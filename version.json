@@ -1,10 +1,10 @@
 {
-    "version": "2.2.7-cpp",
-    "versionCode": 31370,
+    "version": "2.2.9-cpp",
+    "versionCode": 31390,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.7-cpp/zero_rejoin.apk",
-    "sha256": "6a49e92cce12a3937089b0a3866084f43d123a4cd1030a1eda3c357ff5e9cdf5",
-    "size": 6008117,
-    "notes": "Ban C++ 2.2.7-cpp: FIX CHINH - presence API gui kem cookie account (Roblox bat buoc auth, anon 401 => Roblox khong bao gio mo). Co CSRF retry. Day la ban dung de farm.",
-    "publishedAt": "2026-12-28T15:54:33Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.9-cpp/zero_rejoin.apk",
+    "sha256": "2dfa3e9d77bc9a24f57a185544e6bfa58ae23de6459474129a690e8d846b9f50",
+    "size": 6012213,
+    "notes": "Ban C++ 2.2.9-cpp: FIX 'Vui long thu lai' — hold duration dung challengeTime PX (2-3s thay 4.8-7s), ladder thich nghi +0.7s/lan retry. Dai RE 10 agent PX: xem repo pxsolver-service.",
+    "publishedAt": "2026-12-28T20:32:28Z"
 }
