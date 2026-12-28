@@ -1,10 +1,10 @@
 {
-    "version": "2.2.5-cpp",
-    "versionCode": 31350,
+    "version": "2.2.6-cpp",
+    "versionCode": 31360,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.5-cpp/zero_rejoin.apk",
-    "sha256": "455ecec998b6d9ccd8a9b19335438df1204e7dcdce951ee92bec2291d115aa0f",
-    "size": 5999925,
-    "notes": "Ban C++ 2.2.5-cpp: chan vong start_rejoin o lop Java (Roblox mo binh thuong), running() gom loop detach, telemetry chong spam, event join/launch.",
-    "publishedAt": "2026-12-28T15:13:30Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.2.6-cpp/zero_rejoin.apk",
+    "sha256": "00a3c1909933fa05fb08c83361f6c1a54fd1ff4f626c62e8eb120f31d10ec3e5",
+    "size": 6004021,
+    "notes": "Ban C++ 2.2.6-cpp: telemetry duong presence im lang (presence_unavailable/http_fail/bad_uid) — do duoc vi sao Roblox chua mo.",
+    "publishedAt": "2026-12-28T15:34:20Z"
 }
