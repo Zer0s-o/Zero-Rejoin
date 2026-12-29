@@ -1,10 +1,10 @@
 {
-    "version": "2.9.0-cpp",
-    "versionCode": 31530,
+    "version": "2.10.0-cpp",
+    "versionCode": 31540,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.9.0-cpp/zero_rejoin.apk",
-    "sha256": "d6007484e0584868537eb8f37fe68f208c719e8e6846c063e4020de1ebeb8ba9",
-    "size": 6065461,
-    "notes": "Ban C++ 2.9.0-cpp: live update (remote config /rc + hot JS — tweak khong can cai đè APK), tu dong bat AccessibilityService khi engine start, toan bo fix truoc do.",
-    "publishedAt": "2026-12-29T15:43:35Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.10.0-cpp/zero_rejoin.apk",
+    "sha256": "c4fba4380c122c0b0182a9a242b26e585aede479478ee96a8dece0db26898207",
+    "size": 6069557,
+    "notes": "Ban C++ 2.10.0-cpp: FIX farm treo sau lan join dau (su khong timeout -> engine block vinh vien) + live update (remote config /rc + hot JS) + tu dong bat a11y + tick_slow telemetry.",
+    "publishedAt": "2026-12-29T23:41:25Z"
 }
