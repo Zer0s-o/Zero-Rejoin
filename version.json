@@ -1,10 +1,10 @@
 {
-    "version": "2.4.1-cpp",
-    "versionCode": 31460,
+    "version": "2.5.0-cpp",
+    "versionCode": 31470,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.4.1-cpp/zero_rejoin.apk",
-    "sha256": "b572e63aa055bbbeefb9f7ebb02a12afb861481f5a53fd32455dbd6abc09a026",
-    "size": 6024501,
-    "notes": "Ban C++ 2.4.1-cpp: fix sampler bar do dung rect nut that (samples=0 truoc do). Bar-measuring press hoat dong: press 1-2 lan dau hoc CT, sau do dung chuan.",
-    "publishedAt": "2026-12-29T06:16:56Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.5.0-cpp/zero_rejoin.apk",
+    "sha256": "af294bc228b185323730916e2dfe7e95446762d18121189dafc4d8895f2de692",
+    "size": 6044981,
+    "notes": "Ban C++ 2.5.0-cpp: PX verdict write-back — solver giai xong -> ghi _px3 success + _pxvid + pxcts vao Roblox cookie DB -> cac join sau waive (captcha vo hinh). Can solver chay cung mang nha (cung IP).",
+    "publishedAt": "2026-12-29T06:46:01Z"
 }
