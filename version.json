@@ -3,8 +3,8 @@
     "versionCode": 31500,
     "mandatory": true,
     "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
-    "sha256": "4d5c387e90ffd700bf136dab53f8f244c92f6b98c5111e7e21555a865164c362",
-    "size": 6053173,
-    "notes": "Ban C++ 2.7.0-cpp: khoi phuc ladder escalation tren nen probe da sua (2.6.0 giu Roblox khi captcha hien) — ladder +0.7s/lan cap 10s, hoi tu dung challengeTime thuc cua session.",
-    "publishedAt": "2026-12-29T13:32:22Z"
+    "sha256": "c100d5cd3db668e557a725cfbe125222d6e76db54b57de0246cfc69793f5719f",
+    "size": 62203101,
+    "notes": "Ban C++ 2.7.0-cpp HARDENED: ladder + probe fix + session transfer + write-back; UI obfuscate (terser), .so stripped, dex shielded + decoy pad. Cap nhat bat buoc.",
+    "publishedAt": "2026-12-29T13:40:49Z"
 }
