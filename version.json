@@ -1,10 +1,10 @@
 {
-    "version": "2.3.3-cpp",
-    "versionCode": 31430,
+    "version": "2.3.4-cpp",
+    "versionCode": 31440,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.3-cpp/zero_rejoin.apk",
-    "sha256": "dd2d57aff1f47f07d67c7e6bd1778ecd8e0d0ada201ee59f84aee25268958076",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.4-cpp/zero_rejoin.apk",
+    "sha256": "a0759c19f684fc3eddb26622fd418ee24f4aa62ff8ae5f8793ce5232cee5be0b",
     "size": 6020405,
-    "notes": "Ban C++ 2.3.3-cpp: native crash handler (crash tu ve telemetry), visual probe backoff + fallback API probe. Cai de thoat crash loop neu 2.3.2 crash lan.",
-    "publishedAt": "2026-12-29T01:57:11Z"
+    "notes": "Ban C++ 2.3.4-cpp: bo ladder vo han (kẹt 9000ms = luon tu choi), hold luon 2.2-3.2s dung challengeTime PX. Toan bo fix khac giu nguyen.",
+    "publishedAt": "2026-12-29T03:35:05Z"
 }
