@@ -1,10 +1,10 @@
 {
-    "version": "2.5.1-cpp",
-    "versionCode": 31480,
+    "version": "2.6.0-cpp",
+    "versionCode": 31490,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.5.1-cpp/zero_rejoin.apk",
-    "sha256": "60b1dd8ee74c2b4a4924da79f3eed2ddaa64acd855a9e71f4227a4b4687df1ed",
-    "size": 6049077,
-    "notes": "Ban C++ 2.5.1-cpp: fleet self-update tu dong (engine check feed 30p/lan, tu tai + cai bat buoc khong can cham may). Gom sampler rect fix + PX write-back cua 2.4.1/2.5.0.",
-    "publishedAt": "2026-12-29T08:31:24Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.6.0-cpp/zero_rejoin.apk",
+    "sha256": "fc29e876e37170fd052d898e06bdcebc010e253f18ca1aab104986f382865423",
+    "size": 6053173,
+    "notes": "Ban C++ 2.6.0-cpp: device PX session transfer — solver_tick gui _pxvid/pxcts/_px3 cua thiet bi trong /submit; solver lam viec trong danh tinh session that cua WebView (PX cham tren lich su cookie that). Can solver chay cung mang nha (cung IP).",
+    "publishedAt": "2026-12-29T11:39:05Z"
 }
