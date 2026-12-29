@@ -1,10 +1,10 @@
 {
-    "version": "2.3.4-cpp",
-    "versionCode": 31440,
+    "version": "2.4.0-cpp",
+    "versionCode": 31450,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.4-cpp/zero_rejoin.apk",
-    "sha256": "a0759c19f684fc3eddb26622fd418ee24f4aa62ff8ae5f8793ce5232cee5be0b",
-    "size": 6020405,
-    "notes": "Ban C++ 2.3.4-cpp: bo ladder vo han (kẹt 9000ms = luon tu choi), hold luon 2.2-3.2s dung challengeTime PX. Toan bo fix khac giu nguyen.",
-    "publishedAt": "2026-12-29T03:35:05Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.4.0-cpp/zero_rejoin.apk",
+    "sha256": "8baea87c8e680e548024711efe6eb75cd0f798388d9723eb1c5b27704b99d057",
+    "size": 6024501,
+    "notes": "Ban C++ 2.4.0-cpp: bar-measuring press — do bar fill trong luc giu de suy ra challengeTime that cua session (PX adaptive), press ke tiep hold dung chuan. Sau 1-2 press 'chua du' se chinh xac.",
+    "publishedAt": "2026-12-29T05:45:31Z"
 }
