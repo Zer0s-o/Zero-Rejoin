@@ -1,10 +1,10 @@
 {
-    "version": "2.4.0-cpp",
-    "versionCode": 31450,
+    "version": "2.4.1-cpp",
+    "versionCode": 31460,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.4.0-cpp/zero_rejoin.apk",
-    "sha256": "8baea87c8e680e548024711efe6eb75cd0f798388d9723eb1c5b27704b99d057",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.4.1-cpp/zero_rejoin.apk",
+    "sha256": "b572e63aa055bbbeefb9f7ebb02a12afb861481f5a53fd32455dbd6abc09a026",
     "size": 6024501,
-    "notes": "Ban C++ 2.4.0-cpp: bar-measuring press — do bar fill trong luc giu de suy ra challengeTime that cua session (PX adaptive), press ke tiep hold dung chuan. Sau 1-2 press 'chua du' se chinh xac.",
-    "publishedAt": "2026-12-29T05:45:31Z"
+    "notes": "Ban C++ 2.4.1-cpp: fix sampler bar do dung rect nut that (samples=0 truoc do). Bar-measuring press hoat dong: press 1-2 lan dau hoc CT, sau do dung chuan.",
+    "publishedAt": "2026-12-29T06:16:56Z"
 }
