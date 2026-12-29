@@ -1,10 +1,10 @@
 {
-    "version": "2.6.0-cpp",
-    "versionCode": 31490,
+    "version": "2.7.0-cpp",
+    "versionCode": 31500,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.6.0-cpp/zero_rejoin.apk",
-    "sha256": "fc29e876e37170fd052d898e06bdcebc010e253f18ca1aab104986f382865423",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
+    "sha256": "4d5c387e90ffd700bf136dab53f8f244c92f6b98c5111e7e21555a865164c362",
     "size": 6053173,
-    "notes": "Ban C++ 2.6.0-cpp: device PX session transfer — solver_tick gui _pxvid/pxcts/_px3 cua thiet bi trong /submit; solver lam viec trong danh tinh session that cua WebView (PX cham tren lich su cookie that). Can solver chay cung mang nha (cung IP).",
-    "publishedAt": "2026-12-29T11:39:05Z"
+    "notes": "Ban C++ 2.7.0-cpp: khoi phuc ladder escalation tren nen probe da sua (2.6.0 giu Roblox khi captcha hien) — ladder +0.7s/lan cap 10s, hoi tu dung challengeTime thuc cua session.",
+    "publishedAt": "2026-12-29T13:32:22Z"
 }
