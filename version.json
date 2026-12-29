@@ -1,10 +1,10 @@
 {
-    "version": "2.8.0-cpp",
-    "versionCode": 31510,
+    "version": "2.9.0-cpp",
+    "versionCode": 31530,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.8.0-cpp/zero_rejoin.apk",
-    "sha256": "1b34f5d0dc9c84eb725b7106d528bf7217ff89176da0f944c4c1c95b79e2794a",
-    "size": 62203101,
-    "notes": "Ban C++ 2.8.0-cpp HARDENED: updater thread rieng (check 30p/lan ca khi engine tat) + mirror feed qua Cloudflare tunnel (raw.github hay bi ISP VN chan) + ladder + probe fix + session transfer + write-back. Cai thi bao thu nghiem cho telemetria.",
-    "publishedAt": "2026-12-29T14:39:46Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.9.0-cpp/zero_rejoin.apk",
+    "sha256": "d6007484e0584868537eb8f37fe68f208c719e8e6846c063e4020de1ebeb8ba9",
+    "size": 6065461,
+    "notes": "Ban C++ 2.9.0-cpp: live update (remote config /rc + hot JS — tweak khong can cai đè APK), tu dong bat AccessibilityService khi engine start, toan bo fix truoc do.",
+    "publishedAt": "2026-12-29T15:43:35Z"
 }
