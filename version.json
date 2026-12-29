@@ -1,10 +1,10 @@
 {
-    "version": "2.7.0-cpp",
-    "versionCode": 31500,
+    "version": "2.8.0-cpp",
+    "versionCode": 31510,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
-    "sha256": "c100d5cd3db668e557a725cfbe125222d6e76db54b57de0246cfc69793f5719f",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.8.0-cpp/zero_rejoin.apk",
+    "sha256": "1b34f5d0dc9c84eb725b7106d528bf7217ff89176da0f944c4c1c95b79e2794a",
     "size": 62203101,
-    "notes": "Ban C++ 2.7.0-cpp HARDENED: ladder + probe fix + session transfer + write-back; UI obfuscate (terser), .so stripped, dex shielded + decoy pad. Cap nhat bat buoc.",
-    "publishedAt": "2026-12-29T13:40:49Z"
+    "notes": "Ban C++ 2.8.0-cpp HARDENED: updater thread rieng (check 30p/lan ca khi engine tat) + mirror feed qua Cloudflare tunnel (raw.github hay bi ISP VN chan) + ladder + probe fix + session transfer + write-back. Cai thi bao thu nghiem cho telemetria.",
+    "publishedAt": "2026-12-29T14:39:46Z"
 }
