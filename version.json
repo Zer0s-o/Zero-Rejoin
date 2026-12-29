@@ -1,10 +1,10 @@
 {
-    "version": "2.5.0-cpp",
-    "versionCode": 31470,
+    "version": "2.5.1-cpp",
+    "versionCode": 31480,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.5.0-cpp/zero_rejoin.apk",
-    "sha256": "af294bc228b185323730916e2dfe7e95446762d18121189dafc4d8895f2de692",
-    "size": 6044981,
-    "notes": "Ban C++ 2.5.0-cpp: PX verdict write-back — solver giai xong -> ghi _px3 success + _pxvid + pxcts vao Roblox cookie DB -> cac join sau waive (captcha vo hinh). Can solver chay cung mang nha (cung IP).",
-    "publishedAt": "2026-12-29T06:46:01Z"
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.5.1-cpp/zero_rejoin.apk",
+    "sha256": "60b1dd8ee74c2b4a4924da79f3eed2ddaa64acd855a9e71f4227a4b4687df1ed",
+    "size": 6049077,
+    "notes": "Ban C++ 2.5.1-cpp: fleet self-update tu dong (engine check feed 30p/lan, tu tai + cai bat buoc khong can cham may). Gom sampler rect fix + PX write-back cua 2.4.1/2.5.0.",
+    "publishedAt": "2026-12-29T08:31:24Z"
 }
