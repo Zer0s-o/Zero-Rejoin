@@ -1,10 +1,10 @@
 {
-    "version": "2.3.1-cpp",
-    "versionCode": 31410,
+    "version": "2.3.2-cpp",
+    "versionCode": 31420,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.1-cpp/zero_rejoin.apk",
-    "sha256": "ef3a0e30fa35b192758d14a42d93bfa389b11ee1a56e4bb8e101e8c171cecf5c",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.3.2-cpp/zero_rejoin.apk",
+    "sha256": "3af75255806a8a5d34fabb20d8946ccd0b0061808e04da1fd367de05459ae86c",
     "size": 6016309,
-    "notes": "Ban C++ 2.3.1-cpp: FIX captcha_state doc header (probe cu luon tra rong -> kill/relaunch lap trong khi captcha hien). ZeroAccessibility bao press ve telemetry.",
-    "publishedAt": "2026-12-28T23:59:13Z"
+    "notes": "Ban C++ 2.3.2-cpp: probe captcha bang hinh anh (khong pha session client — nguyen nhan PX tu choi press 'Vui long thu lai'), ladder reset dung khi challenge moi.",
+    "publishedAt": "2026-12-29T01:45:38Z"
 }
