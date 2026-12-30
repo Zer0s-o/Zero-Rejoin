@@ -1,10 +1,10 @@
 {
-    "version": "2.10.0-cpp",
-    "versionCode": 31540,
+    "version": "2.10.1-cpp",
+    "versionCode": 31550,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.10.0-cpp/zero_rejoin.apk",
-    "sha256": "c4fba4380c122c0b0182a9a242b26e585aede479478ee96a8dece0db26898207",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.10.1-cpp/zero_rejoin.apk",
+    "sha256": "c4ede78af96ce695e3d003dc8b1883300c367fbcb5c9c6abda45286595d88322",
     "size": 6069557,
-    "notes": "Ban C++ 2.10.0-cpp: FIX farm treo sau lan join dau (su khong timeout -> engine block vinh vien) + live update (remote config /rc + hot JS) + tu dong bat a11y + tick_slow telemetry.",
-    "publishedAt": "2026-12-29T23:41:25Z"
+    "notes": "Ban C++ 2.10.1-cpp: a11y state trong heartbeat (server thay trang thai AccessibilityService tung thiet bi tu xa) + toan bo fix truoc do (watchdog su, live update, session transfer).",
+    "publishedAt": "2026-12-30T00:20:12Z"
 }
