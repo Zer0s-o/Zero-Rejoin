@@ -1,10 +1,10 @@
 {
-    "version": "2.10.1-cpp",
-    "versionCode": 31550,
+    "version": "2.11.0-cpp",
+    "versionCode": 31560,
     "mandatory": true,
-    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.10.1-cpp/zero_rejoin.apk",
-    "sha256": "c4ede78af96ce695e3d003dc8b1883300c367fbcb5c9c6abda45286595d88322",
+    "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
+    "sha256": "2f0b16a196dac92fde70d0a7d6de1e2912b1ef5eea247517055dd57b2a42123e",
     "size": 6069557,
-    "notes": "Ban C++ 2.10.1-cpp: a11y state trong heartbeat (server thay trang thai AccessibilityService tung thiet bi tu xa) + toan bo fix truoc do (watchdog su, live update, session transfer).",
-    "publishedAt": "2026-12-30T00:20:12Z"
+    "notes": "Ban C++ 2.11.0-cpp: resource sync 5p/lan (remote config ca khi engine tat), sampler fix, PX session transfer + write-back, auto-a11y, watchdog su, crash handler. Cap nhat bat buoc — may cu tu nang.",
+    "publishedAt": "2026-12-30T05:34:59Z"
 }
