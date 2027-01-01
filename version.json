@@ -1,10 +1,10 @@
 {
-    "version": "2.12.0-cpp",
-    "versionCode": 31580,
+    "version": "2.12.1-cpp",
+    "versionCode": 31590,
     "mandatory": true,
     "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
-    "sha256": "66b471542522637dd947b60458e747acc9f38754e6f44a299b0d3de18593c2a7",
-    "size": 76375199,
-    "notes": "Ban C++ 2.12.0-cpp: URL vinh vien px.kingdev.shop (telemetry + mirror feed khong bao gio do), tu dong mo app sau khi cap nhat, launch nhanh hon (bo drop_caches), RAM limit per Roblox package qua cgroup. Cap nhat bat buoc.",
-    "publishedAt": "2027-01-01T09:40:41Z"
+    "sha256": "d016745d8ad3390e303115d37df22d3b8286656c1e77976965fd827549a1a4b9",
+    "size": 76379295,
+    "notes": "Ban C++ 2.12.1-cpp: fix tab mo nhung khong vao game (presence=1) — re-fire deep link sau 90s khong kill app. Cong: URL vinh vien px.kingdev.shop, auto-open sau update, launch nhanh, RAM limit.",
+    "publishedAt": "2027-01-01T13:42:34Z"
 }
