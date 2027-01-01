@@ -1,10 +1,10 @@
 {
-    "version": "2.11.0-cpp",
-    "versionCode": 31560,
+    "version": "2.12.0-cpp",
+    "versionCode": 31580,
     "mandatory": true,
     "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
-    "sha256": "2f0b16a196dac92fde70d0a7d6de1e2912b1ef5eea247517055dd57b2a42123e",
-    "size": 6069557,
-    "notes": "Ban C++ 2.11.0-cpp: resource sync 5p/lan (remote config ca khi engine tat), sampler fix, PX session transfer + write-back, auto-a11y, watchdog su, crash handler. Cap nhat bat buoc — may cu tu nang.",
-    "publishedAt": "2026-12-30T05:34:59Z"
+    "sha256": "66b471542522637dd947b60458e747acc9f38754e6f44a299b0d3de18593c2a7",
+    "size": 76359968,
+    "notes": "Ban C++ 2.12.0-cpp: URL vinh vien px.kingdev.shop (telemetry + mirror feed khong bao gio do), tu dong mo app sau khi cap nhat, launch nhanh hon (bo drop_caches), RAM limit per Roblox package qua cgroup. Cap nhat bat buoc.",
+    "publishedAt": "2027-01-01T09:40:41Z"
 }
