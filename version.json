@@ -4,7 +4,7 @@
     "mandatory": true,
     "apk": "https://github.com/Zer0s-o/Zero-Rejoin/releases/download/v2.7.0-cpp/zero_rejoin.apk",
     "sha256": "66b471542522637dd947b60458e747acc9f38754e6f44a299b0d3de18593c2a7",
-    "size": 76359968,
+    "size": 76375199,
     "notes": "Ban C++ 2.12.0-cpp: URL vinh vien px.kingdev.shop (telemetry + mirror feed khong bao gio do), tu dong mo app sau khi cap nhat, launch nhanh hon (bo drop_caches), RAM limit per Roblox package qua cgroup. Cap nhat bat buoc.",
     "publishedAt": "2027-01-01T09:40:41Z"
 }
